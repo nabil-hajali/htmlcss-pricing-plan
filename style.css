@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+button {
+    background-color: transparent;
+    border-style: none;
+}
+
+:root {
+    --plans-black: black;
+    --plans-white: white;
+    --plans-primary: #6500ff;
+    --plans-discount-badge-bg: #e3e3e3;
+    --plans-text-muted: #888488;
+}
+
+
+
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+
+}
+    .text-muted {
+        color: var(--plans-text-muted);
+    }
+
+    .badge{
+        background-color: var(--plans-discount-badge-bg);
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+    }
+
+    .btn{
+        
+        display: block;
+        width: 100%;
+        padding: 1rem 2rem;
+        border-radius: 1rem;
+    }
+
+    .btn-lg{
+        padding: 1.5rem 2rem;
+        font-size: 1.25rem;
+    }
+
+
+    .btn-primary{
+
+        background-color: var(--plans-primary);
+        color: var(--plans-white);
+    }
+
+
+#plans {
+    padding: 1rem;
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    p {
+        color: var(--plans-text-muted);
+    }
+}
+
+/*Plans*/
+
+#price_togglers {
+
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 1rem;
+    margin-bottom: 3rem;
+
+
+    button, .btn
+    {
+        font-size: 1.15rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    i {
+        font-size: 1.5rem;
+    }
+
+    span {
+        color: var(--plans-text-muted);
+    }
+}
+
+
+
+.card {
+
+    box-shadow: 0 0 8px var(--plans-text-muted);
+    border-radius: 1rem;
+    padding: 2rem;
+
+    .plan_price {
+        text-align: center;
+
+        .currency {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 4rem;
+            font-weight: bolder;
+        }
+    }
+
+    .discount{
+        margin: 2rem 0;
+    }
+    
+}
